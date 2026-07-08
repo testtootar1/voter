@@ -1,0 +1,6 @@
+{
+  "name": "VoterHub",
+  "description": "Constituency Management Platform for managing voters, tracking local issues, and handling communication campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
